@@ -1,0 +1,32 @@
+
+body {
+  background: linear-gradient(135deg, #000, #1e293b);
+  font-family: Arial, sans-serif;
+  color: white;
+  display: flex;
+  min-height: 100vh;
+  align-items: center;
+  justify-content: center;
+}
+.card {
+  background: #0f172a;
+  padding: 20px;
+  border-radius: 16px;
+  width: 320px;
+  text-align: center;
+}
+img {
+  width: 100%;
+  border-radius: 12px;
+  margin: 10px 0;
+}
+input, button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 8px;
+  border: none;
+}
+button {
+  cursor: pointer;
+}
